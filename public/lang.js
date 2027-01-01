@@ -17,7 +17,7 @@ const translations = {
       "Técnico Superior en Administración de Sistemas (ASIR) especializado en servidores Linux, virtualización (Proxmox VE, KVM, Hyper-V), Infraestructura como Código (Ansible, cloud-init) y seguridad en profundidad (ENS Categoría Media, Wazuh, UFW y PKI privada). Disfruto automatizando despliegues, diagnosticando incidencias de red mediante análisis de causa raíz, creando herramientas ligeras en Python y Bash e integrando la IA como herramienta de apoyo respetando las mejores prácticas de seguridad, revisión y aislamiento de secretos.",
     projectsTitle: "Proyectos destacados",
     proj1Desc:
-      "Demonio backend en Python 3 sin dependencias externas integrado con Nginx para telemetría en tiempo real desde <code>/proc</code> y <code>/sys</code>, health checks same-origin y control bajo demanda de servicios y backups con enlace exclusivo a loopback.",
+      "Repositorio IaC para aprovisionar y bastionar Proxmox VE y Ubuntu 24.04 LTS con cloud-init, Ansible, UFW/firewall de hipervisor, Docker, Wazuh y GLPI, bajo GitOps e idempotencia (<code>changed=0</code>).",
     proj2Title: "Homelab benita-server",
     proj2Desc:
       "Bastionado en 5 fases sobre Ubuntu 24.04 LTS: aislamiento UFW por VLAN, PKI privada OpenSSL (<code>*.benita.lan</code>), diagnóstico RCA de red mesh TP-Link Omada, expansión LVM2 a 7.3 TiB y backups automáticos diarios.",
@@ -54,7 +54,7 @@ const translations = {
       "Infrastructure-focused Systems Administrator (ASIR) specializing in Linux servers, virtualization (Proxmox VE, KVM, Hyper-V), Infrastructure as Code (Ansible, cloud-init), and defense-in-depth security (ENS Medium, Wazuh, UFW, and private PKI). I enjoy automating deployments, diagnosing network incidents through root cause analysis, building lightweight Python and Bash tools, and integrating AI-assisted workflows while following best practices for security, code review, and secret isolation.",
     projectsTitle: "Featured Projects",
     proj1Desc:
-      "Zero-dependency Python 3 backend daemon integrated with Nginx for real-time telemetry from <code>/proc</code> and <code>/sys</code>, same-origin health checks, and on-demand service and backup controls bound exclusively to loopback.",
+      "IaC reference repository to provision and harden Proxmox VE and Ubuntu 24.04 LTS with cloud-init, Ansible, UFW/hypervisor firewall, Docker, Wazuh, and GLPI using GitOps and idempotency (<code>changed=0</code>).",
     proj2Title: "benita-server Homelab",
     proj2Desc:
       "5-step hardening plan on Ubuntu 24.04 LTS: per-VLAN UFW isolation, private OpenSSL PKI (<code>*.benita.lan</code>), TP-Link Omada mesh RCA troubleshooting, online LVM2 expansion to 7.3 TiB, and automated daily backups.",
