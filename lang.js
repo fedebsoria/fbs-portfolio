@@ -1,3 +1,5 @@
+// Built collaboratively by Federico Bernardo Soria and Google Gemini.
+
 const translations = {
   es: {
     pageTitle: "Federico Bernardo Soria — Sysadmin Linux & Infraestructura",

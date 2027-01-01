@@ -23,3 +23,7 @@ Static personal portfolio website for **Federico Bernardo Soria** (Linux Systems
 - **Build command:** *(empty)*
 - **Build output directory:** `/`
 - **Custom domain:** `federicosoria.work`
+
+## Attribution
+
+Built collaboratively by **Federico Bernardo Soria** and **Google Gemini** (AI-assisted development with manual review, code quality auditing, and security checks).
