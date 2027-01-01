@@ -25,7 +25,6 @@ const translations = {
     proj3Desc:
       "Despliegue y bastionado de Ubuntu Server 24.04 LTS en Hyper-V alojando una API REST en Flask con MariaDB (transacciones ACID y <code>scrypt</code>), proxy inverso Nginx, UFW y Systemd validados con pruebas de integración.",
     viewGithub: "Ver en GitHub →",
-    viewGithubProfile: "Ver perfil en GitHub →",
     stackTitle: "Stack",
     aiTag: "Flujos asistidos por IA",
     languagesTitle: "Idiomas",
@@ -62,7 +61,6 @@ const translations = {
     proj3Desc:
       "Hardened Ubuntu Server 24.04 LTS VM on Hyper-V hosting a Flask REST API with MariaDB (ACID transactions and <code>scrypt</code>), Nginx reverse proxy, UFW, and Systemd validated with an automated integration test suite.",
     viewGithub: "View on GitHub →",
-    viewGithubProfile: "View GitHub profile →",
     stackTitle: "Tech Stack",
     aiTag: "AI-assisted workflows",
     languagesTitle: "Languages",
