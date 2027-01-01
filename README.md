@@ -17,12 +17,12 @@ Static personal portfolio website for **Federico Bernardo Soria** (Linux Systems
 - `assets/server-rack-bg.jpg` — Pixel-art server rack background image.
 - `_headers` — Security headers (CSP, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`).
 
-## Deployment (Cloudflare Pages)
+## Deployment (Cloudflare Workers Static Assets)
 
-- **Framework preset:** `None`
+- **Live URL:** `https://portfolio.federicosoria.work/`
+- **Config:** `wrangler.jsonc` & `.assetsignore`
 - **Build command:** *(empty)*
-- **Build output directory:** `/`
-- **Custom domain:** `federicosoria.work`
+- **Deploy command:** `npx wrangler deploy`
 
 ## Attribution
 
