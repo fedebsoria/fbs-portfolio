@@ -17,6 +17,7 @@ Static personal portfolio website for **Federico Bernardo Soria** (Linux Systems
 - `public/styles.css` — Responsive styles, CSS custom properties, mobile background handling, and reduced-motion support.
 - `public/lang.js` — Safe DOM-based ES/EN translation logic and clipboard helper.
 - `public/assets/server-rack-bg.jpg` — Pixel-art server rack background image.
+- `public/assets/fonts/` — Self-hosted `Sansation` WOFF2 font files (zero third-party requests).
 - `public/_headers` — Security and cache headers for Cloudflare Workers Static Assets.
 - `public/.well-known/security.txt` — Security contact metadata (RFC 9116).
 - `wrangler.jsonc` — Cloudflare Workers Static Assets configuration (`workers_dev: false`, `preview_urls: false`).
