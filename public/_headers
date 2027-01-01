@@ -1,0 +1,15 @@
+# Security headers for Cloudflare Workers Static Assets.
+# Note: Start HSTS with max-age=300; raise to 31536000 once HTTPS redirect is confirmed.
+# Note: If Sansation fonts are self-hosted later, remove the Google Fonts origins from CSP.
+/*
+  Strict-Transport-Security: max-age=300; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-site
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests
+
+/assets/*
+  Cache-Control: public, max-age=604800, immutable

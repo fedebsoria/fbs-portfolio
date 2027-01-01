@@ -1,6 +1,14 @@
-# Exclude repository and config files from public static asset serving.
+# Exclude non-public files if they are ever placed in the assets directory.
 .git
 .gitignore
 .assetsignore
+.env
+.env.*
+.dev.vars*
+.wrangler/
+node_modules/
+*.pem
+*.key
 README.md
+SECURITY.md
 wrangler.jsonc

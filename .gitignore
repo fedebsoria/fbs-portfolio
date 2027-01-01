@@ -12,8 +12,13 @@ desktop.ini
 *.tmp
 *.bak
 
+# Dependencies and local tooling
+node_modules/
+.wrangler/
+
 # Environment variables and secrets
 .env
 .env.*
+.dev.vars*
 *.pem
 *.key
