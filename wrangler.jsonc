@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers Static Assets configuration.
+  // Built collaboratively by Federico Bernardo Soria and Google Gemini.
+  "name": "fbs-portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  }
+}

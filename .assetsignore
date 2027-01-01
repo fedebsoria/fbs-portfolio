@@ -1,0 +1,6 @@
+# Exclude repository and config files from public static asset serving.
+.git
+.gitignore
+.assetsignore
+README.md
+wrangler.jsonc
